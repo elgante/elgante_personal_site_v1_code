@@ -14,12 +14,12 @@ export default function HeroSection() {
         <div className="hero--section--content">
           <p className="section--title">Hey, I'm Ele Brigante</p>
           <h1 className="hero--section--title">
-            <span className="hero--section-title--color">Software</span> <br />
-            Engineering{" "}
+            <span className="hero--section-title--color">A curiuos</span> <br />
+            Builder{" "}
           </h1>
           <p className="hero--section-description">
-            graduate eager to embark on a journey into the dynamic world of
-            technology. <br />
+            eager to embark on a journey into the dynamic world of technology.{" "}
+            <br />
             In active search for professional opportunities with a desire to
             contribute meaningfully
             <br /> to real-world projects.
